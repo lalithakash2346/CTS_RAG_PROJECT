@@ -1,0 +1,94 @@
+                    START
+                      │
+                      ▼
+               Run ingest.py
+                      │
+                      ▼
+              Read PDF Documents
+                      │
+                      ▼
+              Split into Chunks
+                      │
+                      ▼
+           Generate Embeddings
+                      │
+                      ▼
+         Store in ChromaDB
+                      │
+        (One-time activity completed)
+──────────────────────────────────────────
+
+                Run app.py
+                      │
+                      ▼
+              Streamlit UI Opens
+                      │
+                      ▼
+            User enters question
+                      │
+                      ▼
+                  rag.py
+                      │
+                      ▼
+               Router Agent
+                      │
+       ┌──────────────┼──────────────┐
+       │              │              │
+       ▼              ▼              ▼
+
+   RETRIEVE       CLARIFY      DIRECT_ANSWER
+       │              │              │
+       │              │              ▼
+       │              │         Groq LLM
+       │              │              │
+       │              │              ▼
+       │              │        Final Answer
+       │              │
+       │              ▼
+       │      Ask user for more
+       │          details
+       │
+       ▼
+ ChromaDB Similarity Search
+       │
+       ▼
+ Top K Relevant Chunks
+       │
+       ▼
+   Verifier Agent
+       │
+       ▼
+  Enough Context?
+       │
+ ┌─────┴─────┐
+ │           │
+ ▼           ▼
+
+ NO         YES
+ │           │
+ ▼           ▼
+
+Return      Send Context
+"No answer"     +
+            User Question
+                 │
+                 ▼
+             Groq LLM
+                 │
+                 ▼
+          Generate Answer
+                 │
+                 ▼
+          Add Citations
+                 │
+                 ▼
+          Write Logs File
+                 │
+                 ▼
+       Return to Streamlit
+                 │
+                 ▼
+          Display Answer
+                 │
+                 ▼
+                END

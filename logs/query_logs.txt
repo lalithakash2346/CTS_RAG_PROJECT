@@ -1,0 +1,14 @@
+2026-06-08 22:28:35.987076 | What is EfficientNet? | RETRIEVE
+2026-06-08 22:30:48.204450 | leave | CLARIFY
+2026-06-08 22:31:22.968516 | casual leave | CLARIFY
+2026-06-08 22:33:16.486898 | What is EfficientNet-B3? | RETRIEVE
+2026-06-08 22:34:04.680195 | What is the accuracy of ResNet-50? | RETRIEVE
+2026-06-08 22:34:47.879646 | disease | CLARIFY
+2026-06-08 22:35:19.784738 | diseases of plants | RETRIEVE
+2026-06-08 22:36:21.273733 | What is AI? | DIRECT_ANSWER
+2026-06-08 22:46:30.803598 | what is EfficientNet? | RETRIEVE
+2026-06-09 15:37:26.847551 | what is EfficientNet? | RETRIEVE
+2026-06-09 15:39:14.403804 | Who are the authors of Springer_Nature_LaTeX_Template? | RETRIEVE
+2026-06-09 15:40:41.883024 | Who are the authors of A Smart IoT Enabled System for Leaf Disease Detection with Severity and Pesticide Recommendation? | RETRIEVE
+2026-06-09 15:42:47.643094 | Which IOT Sensors are used? | RETRIEVE
+2026-06-09 15:44:05.323324 | List the accuracy of all the 3 models | RETRIEVE
